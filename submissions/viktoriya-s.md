@@ -19,4 +19,4 @@ Online Shop — учебный интернет-магазин товаров д
 - [Деплой](https://online-shop-rouge-eight.vercel.app)
 - [Общий репозиторий](https://github.com/VIKTORIYA-S/online-shop)
 - [Доска задач](https://github.com/users/VIKTORIYA-S/projects/3)
-- **Интервью, где я кандидат:** [Ссылка](https://youtu.be/egUmgkWoCbU)
+- **Интервью, где я кандидат:** [Ссылка](https://youtu.be/NSIXNz3ePu8)
